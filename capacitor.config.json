@@ -1,0 +1,8 @@
+{
+  "appId": "com.jeonghu.koreadiceconquest",
+  "appName": "전국 주사위 땅따먹기",
+  "webDir": "www",
+  "android": {
+    "allowMixedContent": true
+  }
+}

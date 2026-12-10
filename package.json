@@ -1,0 +1,16 @@
+{
+  "name": "korea-dice-conquest",
+  "version": "1.0.0",
+  "description": "전국 주사위 땅따먹기 Android App",
+  "scripts": {
+    "cap:sync": "npx cap sync android",
+    "cap:open": "npx cap open android"
+  },
+  "dependencies": {
+    "@capacitor/core": "^6.1.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.1.0",
+    "@capacitor/android": "^6.1.0"
+  }
+}
